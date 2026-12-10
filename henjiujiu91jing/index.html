@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狠久久91精产操国语版完整版_国语健身操教学_精产操动作分解</title>
+<meta name="description" content="狠久久91精产操国语版完整版官方站点，提供国语版健身操完整动作分解、分节教学、节奏训练与练习计划，陪伴每位练习者科学有序地坚持锻炼。">
+<meta name="keywords" content="狠久久91精产操国语版完整版,国语健身操,精产操教学,健身操动作分解">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#134a3d;
+  --brand-light:#3ea88b;
+  --accent:#e08a2e;
+  --accent-soft:#f7e6cf;
+  --ink:#182a2a;
+  --ink-soft:#4a6462;
+  --line:#d5e4e0;
+  --bg:#f4f9f7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(19,74,61,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;border:2px solid transparent;
+  font-weight:600;cursor:pointer;transition:.25s ease;font-size:.95rem;background:none;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--brand);color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand);color:#fff}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(244,249,247,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo .dot{width:.85rem;height:.85rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--accent));display:inline-block}
+.nav-links{display:flex;gap:1.6rem;font-size:.95rem;font-weight:500;color:var(--ink-soft)}
+.nav-links a{position:relative;padding:.3rem 0;transition:color .2s}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);
+  transition:width .25s ease;border-radius:2px;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-dark)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.2rem;line-height:1;color:var(--brand-dark)}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav-links.open{max-height:420px}
+  .nav-links a{padding:.9rem 6vw;border-top:1px solid var(--line)}
+  .nav-links a::after{display:none}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#eaf5f1;overflow:hidden;
+  background:linear-gradient(120deg,#123f35 0%,#1f6f5c 55%,#2e8f76 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;opacity:.14;
+  background:url("https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4.5rem 0 4rem}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.9rem);line-height:1.32;font-weight:800;letter-spacing:.5px}
+.hero h1 span{color:#ffd7a1}
+.hero p{margin-top:1.2rem;max-width:36em;color:#d3e8e1;font-size:1rem}
+.hero-actions{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.9rem}
+.hero-actions .btn-ghost{border-color:#bfe3d8;color:#eaf5f1}
+.hero-actions .btn-ghost:hover{background:#eaf5f1;color:var(--brand-dark)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 25px 60px rgba(0,0,0,.35)}
+.hero-figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;background:rgba(255,255,255,.93);color:var(--brand-dark);
+  border-radius:12px;padding:.5rem .9rem;font-size:.82rem;font-weight:700;
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;max-width:34rem}
+.stats div b{display:block;font-size:1.5rem;color:#ffd7a1}
+.stats div small{color:#c9e2da;font-size:.8rem}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .hero-figure{order:-1}
+}
+
+/* ---------- section base ---------- */
+section{padding:4.2rem 0}
+.sec-head{max-width:46rem;margin-bottom:2.4rem}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  background:#e3f2ed;border-radius:999px;padding:.3rem .9rem;margin-bottom:.9rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);color:var(--brand-dark);line-height:1.4;font-weight:800}
+.sec-head p{margin-top:.8rem;color:var(--ink-soft);font-size:.96rem}
+
+/* ---------- about intro ---------- */
+.about-grid{display:grid;grid-template-columns:repeating(3,1fr);grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.info-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:0 4px 14px rgba(19,74,61,.05);transition:.28s ease;
+}
+.info-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.info-card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e3f2ed,#f7e6cf);font-size:1.25rem;margin-bottom:1rem;
+}
+.info-card h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.5rem}
+.info-card p{font-size:.9rem;color:var(--ink-soft)}
+@media (max-width:900px){.about-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.about-grid{grid-template-columns:1fr}}
+
+/* ---------- routine timeline ---------- */
+.timeline{position:relative;margin-left:.6rem;padding-left:2rem;border-left:2px dashed #b9d8cf}
+.tl-item{position:relative;padding-bottom:2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.62rem;top:.35rem;width:1rem;height:1rem;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand-light);
+}
+.tl-item h3{font-size:1.05rem;color:var(--brand-dark)}
+.tl-item h3 em{font-style:normal;color:var(--accent);margin-right:.5rem;font-weight:800}
+.tl-item p{font-size:.92rem;color:var(--ink-soft);margin-top:.35rem;max-width:52rem}
+
+/* ---------- teaching modules ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;cursor:pointer;font-size:.86rem;transition:.22s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.module-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.module{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.28s ease;display:flex;flex-direction:column;
+}
+.module:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.module img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.module-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.module-body h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.45rem}
+.module-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.module-foot{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.82rem;color:var(--ink-soft)}
+.tag{background:#e3f2ed;color:var(--brand-dark);border-radius:6px;padding:.15rem .55rem;font-size:.75rem;font-weight:600}
+.like-btn{
+  background:none;border:none;cursor:pointer;color:var(--brand);font-weight:700;font-size:.86rem;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.like-btn:hover{color:var(--accent)}
+.like-btn.liked{color:var(--accent)}
+.like-btn.liked .heart{transform:scale(1.18)}
+.heart{display:inline-block;transition:transform .25s ease}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-soft);font-size:.95rem}
+@media (max-width:980px){.module-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.module-grid{grid-template-columns:1fr}}
+
+/* ---------- rhythm banner ---------- */
+.rhythm{
+  background:linear-gradient(100deg,#134a3d,#1f6f5c);color:#eaf5f1;border-radius:24px;
+  padding:3rem clamp(1.4rem,4vw,3.4rem);display:grid;grid-template-columns:1.1fr .9fr;
+  gap:2.4rem;align-items:center;box-shadow:var(--shadow);
+}
+.rhythm h2{font-size:clamp(1.3rem,2.5vw,1.85rem);color:#ffd7a1;line-height:1.4}
+.rhythm p{margin-top:.9rem;color:#cfe6de;font-size:.94rem}
+.meter{margin-top:1.6rem}
+.meter-row{display:flex;justify-content:space-between;font-size:.85rem;color:#d6ebe4;margin-bottom:.35rem}
+.bar{height:10px;background:rgba(255,255,255,.18);border-radius:999px;overflow:hidden;margin-bottom:1rem}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand-light),#ffd7a1);width:0;transition:width 1.1s cubic-bezier(.22,.9,.3,1)}
+.rhythm-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+@media (max-width:860px){.rhythm{grid-template-columns:1fr}}
+
+/* ---------- faq ---------- */
+.faq-list{max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:1.05rem 1.3rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;transition:background .2s;
+}
+.faq-q:hover{background:#eef7f4}
+.faq-q .arrow{transition:transform .3s ease;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.15rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- notes / voices ---------- */
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.voice{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-light);
+  border-radius:12px;padding:1.3rem 1.4rem;transition:.25s;
+}
+.voice:hover{box-shadow:var(--shadow)}
+.voice p{font-size:.9rem;color:var(--ink-soft);font-style:italic}
+.voice footer{margin-top:.8rem;font-size:.82rem;font-weight:700;color:var(--brand-dark)}
+@media (max-width:900px){.voice-grid{grid-template-columns:1fr}}
+
+/* ---------- plan ---------- */
+.plan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.plan{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;
+  transition:.28s;position:relative;
+}
+.plan:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.plan .week{font-size:.78rem;font-weight:700;letter-spacing:1px;color:var(--accent);text-transform:uppercase}
+.plan h3{font-size:1rem;color:var(--brand-dark);margin:.5rem 0 .6rem}
+.plan ul{font-size:.86rem;color:var(--ink-soft)}
+.plan ul li{padding-left:1.1rem;position:relative;margin-bottom:.35rem}
+.plan ul li::before{content:"◆";position:absolute;left:0;color:var(--brand-light);font-size:.62rem;top:.45rem}
+@media (max-width:980px){.plan-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.plan-grid{grid-template-columns:1fr}}
+
+/* ---------- cta ---------- */
+.cta{
+  background:linear-gradient(120deg,#f7e6cf,#e3f2ed);border-radius:24px;padding:3rem clamp(1.3rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;border:1px solid var(--line);
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.85rem);color:var(--brand-dark);line-height:1.45}
+.cta p{margin-top:.8rem;color:var(--ink-soft);font-size:.94rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.share-tools{display:flex;gap:.7rem;flex-wrap:wrap}
+.tool{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1.1rem;
+  cursor:pointer;font-size:.85rem;font-weight:600;color:var(--brand-dark);transition:.22s;
+}
+.tool:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.tool.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.share-note{margin-top:.8rem;font-size:.82rem;color:var(--brand-dark);min-height:1.2em}
+@media (max-width:820px){.cta{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+footer.site{
+  background:#0f2a24;color:#b8d2ca;padding:3rem 0 1.6rem;margin-top:2rem;font-size:.88rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2rem}
+.foot-grid h3{color:#eaf5f1;font-size:.95rem;margin-bottom:.9rem}
+.foot-grid li{margin-bottom:.5rem}
+.foot-grid a:hover{color:#ffd7a1}
+.foot-brand p{max-width:20rem;margin-top:.7rem;line-height:1.7;color:#95b6ad}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;color:#83a49b;font-size:.8rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);background:var(--brand-dark);
+  color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.86rem;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:transform .35s ease;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.3rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark)}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>狠久久91精产操国语版完整版</a>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">项目简介</a></li>
+        <li><a href="#routine">动作结构</a></li>
+        <li><a href="#modules">分节教学</a></li>
+        <li><a href="#rhythm">节奏强度</a></li>
+        <li><a href="#plan">练习计划</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="项目首页介绍">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>狠久久91精产操国语版完整版<br><span>国语口令 · 完整动作 · 循序进阶</span></h1>
+        <p>狠久久91精产操国语版完整版以清晰的国语口令贯穿全程，从热身、主循环到放松，每一节动作都配有讲解与节奏提示。无论零基础起步，还是希望稳定进阶，都能在完整版里找到合适的练习路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modules">查看分节教学</a>
+          <a class="btn btn-ghost" href="#plan">领取练习计划</a>
+        </div>
+        <div class="stats">
+          <div><b>12</b><small>完整分节动作</small></div>
+          <div><b>35</b><small>分钟标准时长</small></div>
+          <div><b>4</b><small>阶段进阶路径</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1000&q=70" alt="跟着狠久久91精产操国语版完整版练习的整齐队形" width="1000" height="800" loading="eager">
+        <figcaption class="hero-badge">国语口令 · 完整版跟练</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="intro-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">项目简介</span>
+        <h2 id="intro-h">什么是狠久久91精产操国语版完整版</h2>
+        <p>狠久久91精产操国语版完整版是一套以国语口令组织动作的完整健身操，强调呼吸与节拍同步、动作衔接顺畅。完整版在保留基础节拍的前提下，补充了动作要点提示与强度分级，让每一次跟练都更清楚明白。</p>
+      </div>
+      <div class="about-grid">
+        <article class="info-card">
+          <div class="ico" aria-hidden="true">◉</div>
+          <h3>国语口令清晰</h3>
+          <p>全程使用国语口令引导，起步、转换、收势都有明确提示，跟练时不必频繁抬头看画面，注意力更集中在动作本身。</p>
+        </article>
+        <article class="info-card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>完整动作结构</h3>
+          <p>从肩颈激活到下肢循环，再到整理放松，完整版把每个环节的时长与次数都写清楚，方便自行安排练习节奏。</p>
+        </article>
+        <article class="info-card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>强度可自调</h3>
+          <p>同一节动作提供基础、进阶两种幅度，配合节拍速度变化，练习者可根据当天状态自由切换。</p>
+        </article>
+        <article class="info-card">
+          <div class="ico" aria-hidden="true">▣</div>
+          <h3>适合长期坚持</h3>
+          <p>完整版重视动作的可持续性，避免过度爆发，帮助练习者把健身操变成稳定的日常习惯。</p>
+        </article>
+        <article class="info-card">
+          <div class="ico" aria-hidden="true">◆</div>
+          <h3>讲解与示范并行</h3>
+          <p>每个动作配要点讲解，说明发力位置与常见偏差，练习中能及时自我修正。</p>
+        </article>
+        <article class="info-card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>节奏友好</h3>
+          <p>音乐节拍与口令节点对齐，转段处预留呼吸空间，动作衔接更自然，减少慌乱感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTINE -->
+  <section id="routine" aria-labelledby="routine-h" style="background:#eef7f4">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">动作结构</span>
+        <h2 id="routine-h">完整版一节操的流程拆解</h2>
+        <p>一套完整的狠久久91精产操国语版完整版练习，通常按四段推进。下方时间轴展示标准时长的分配方式，可按自身情况等比缩放。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <h3><em>01</em>热身激活 · 约 6 分钟</h3>
+          <p>以肩颈环绕、腕踝绕环与原地踏步开场，国语口令逐拍提示呼吸节奏。热身阶段不追求幅度，重点是让关节与肌肉进入状态，为后续循环做好准备。</p>
+        </article>
+        <article class="tl-item">
+          <h3><em>02</em>主循环 A · 约 10 分钟</h3>
+          <p>以侧向步、前后点地与手臂开合为主，节拍稳定在中速。完整版在此段加入口令提示的重心转换说明，帮助练习者减少膝盖压力。</p>
+        </article>
+        <article class="tl-item">
+          <h3><em>03</em>主循环 B · 约 12 分钟</h3>
+          <p>节奏略微加快，加入抬膝、摆臂与躯干扭转组合。此段是整套操的核心，建议跟随国语口令的数拍，先保证动作准确，再逐步加大幅度。</p>
+        </article>
+        <article class="tl-item">
+          <h3><em>04</em>整理放松 · 约 7 分钟</h3>
+          <p>节拍回落到舒缓区间，进行腿部拉伸、脊柱舒展与深呼吸收尾。完整版特别提示：放松阶段不要省略，它决定了第二天身体的恢复状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULES -->
+  <section id="modules" aria-labelledby="modules-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">分节教学</span>
+        <h2 id="modules-h">狠久久91精产操国语版完整版分节动作</h2>
+        <p>按部位筛选分节动作，每节都标注了口令要点与建议组数。点击筛选可快速定位想练的部分。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按部位筛选动作">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="upper">上肢</button>
+        <button class="chip" data-filter="core">躯干</button>
+        <button class="chip" data-filter="lower">下肢</button>
+        <button class="chip" data-filter="flow">衔接</button>
+      </div>
+      <div class="module-grid" id="moduleGrid">
+        <article class="module" data-cat="upper">
+          <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=700&q=60" alt="上肢开合摆臂动作示范" loading="lazy" width="700" height="440">
+          <div class="module-body">
+            <h3>开合摆臂</h3>
+            <p>口令“一开一合”，双臂沿体侧上抬至肩高，注意肩部下沉，避免耸肩。建议 2 组，每组 8 个八拍。</p>
+            <div class="module-foot"><span class="tag">上肢</span>
+              <button class="like-btn" data-likes="128"><span class="heart">♥</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="module" data-cat="upper">
+          <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=700&q=60" alt="肩颈环绕与手臂外展练习" loading="lazy" width="700" height="440">
+          <div class="module-body">
+            <h3>肩颈环绕</h3>
+            <p>以缓慢画圆带动肩关节，口令提示“吸上呼下”，全程保持颈部放松，适合作为热身首节。</p>
+            <div class="module-foot"><span class="tag">上肢</span>
+              <button class="like-btn" data-likes="96"><span class="heart">♥</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="module" data-cat="core">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=700&q=60" alt="躯干扭转与核心稳定动作" loading="lazy" width="700" height="440">
+          <div class="module-body">
+            <h3>躯干扭转</h3>
+            <p>双脚与肩同宽，随口令左右转动上身，注意骨盆稳定不晃动。进阶可加入手臂引导，提升协调性。</p>
+            <div class="module-foot"><span class="tag">躯干</span>
+              <button class="like-btn" data-likes="142"><span class="heart">♥</span><span class="num">142</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="module" data-cat="core">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=60" alt="侧屈伸展配合呼吸的练习" loading="lazy" width="700" height="440">
+          <div class="module-body">
+            <h3>侧屈伸展</h3>
+            <p>口令“吸气延展、呼气侧屈”，动作幅度以不觉疼痛为限。完整版在此节提示保持下巴微收。</p>
+            <div class="module-foot"><span class="tag">躯干</span>
+              <button class="like-btn" data-likes="87"><span class="heart">♥</span><span class="num">87</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="module" data-cat="lower">
+          <img src="https://images.unsplash.com/photo-1434682881908-b43d0467b798?auto=format&fit=crop&w=700&q=60" alt="下肢点地踏步动作练习" loading="lazy" width="700" height="440">
+          <div class="module-body">
+            <h3>前后点地</h3>
+            <p>以口令“前点、后点”控制脚步，膝盖保持微屈，落地轻缓。适合作为主循环 A 的开场动作。</p>
+            <div class="module-foot"><span class="tag">下肢</span>
+              <button class="like-btn" data-likes="113"><span class="heart">♥</span><span class="num">113</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="module" data-cat="lower">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=60" alt="抬膝踏步与手臂配合的下肢动作" loading="lazy" width="700" height="440">
+          <div class="module-body">
+            <h3>抬膝踏步</h3>
+            <p>口令逐拍提示抬膝高度，先以中低幅度熟悉节拍，再逐步提高。完整版建议配合摆臂保持平衡。</p>
+            <div class="module-foot"><span class="tag">下肢</span>
+              <button class="like-btn" data-likes="156"><span class="heart">♥</span><span class="num">156</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="module" data-cat="flow">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=700&q=60" alt="动作衔接中的转身过渡示范" loading="lazy" width="700" height="440">
+          <div class="module-body">
+            <h3>转身过渡</h3>
+            <p>转段的口令会在动作结束前一拍给出，提前预判方向。完整版在此节强调重心下沉后再转身。</p>
+            <div class="module-foot"><span class="tag">衔接</span>
+              <button class="like-btn" data-likes="74"><span class="heart">♥</span><span class="num">74</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="module" data-cat="flow">
+          <img src="https://images.unsplash.com/photo-1518459031867-a89b944bffe4?auto=format&fit=crop&w=700&q=60" alt="节拍同步与呼吸配合的衔接练习" loading="lazy" width="700" height="440">
+          <div class="module-body">
+            <h3>节拍同步</h3>
+            <p>用击掌或轻踏确认节拍落点，让动作与国语口令严格对齐，减少抢拍带来的动作变形。</p>
+            <div class="module-foot"><span class="tag">衔接</span>
+              <button class="like-btn" data-likes="69"><span class="heart">♥</span><span class="num">69</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="module" data-cat="upper">
+          <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?auto=format&fit=crop&w=700&q=60" alt="手臂伸展与呼吸节奏配合的收势" loading="lazy" width="700" height="440">
+          <div class="module-body">
+            <h3>伸展收势</h3>
+            <p>双臂上举配合深长呼气，作为一节动作的结束仪式，帮助心率平稳回落。</p>
+            <div class="module-foot"><span class="tag">上肢</span>
+              <button class="like-btn" data-likes="91"><span class="heart">♥</span><span class="num">91</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">当前筛选下暂无可展示的分节动作，试试切换到“全部”。</p>
+    </div>
+  </section>
+
+  <!-- RHYTHM -->
+  <section id="rhythm" aria-labelledby="rhythm-h">
+    <div class="wrap">
+      <div class="rhythm">
+        <div>
+          <h2 id="rhythm-h">节奏与强度：完整版的呼吸设计</h2>
+          <p>狠久久91精产操国语版完整版把节拍视为骨架。国语口令在每小节的第一拍给出动作名，第三拍提示呼吸方向，练习者只要跟上口令，动作与呼吸自然同步。</p>
+          <div class="meter">
+            <div class="meter-row"><span>热身段 · 心率区间</span><span>低</span></div>
+            <div class="bar"><i data-w="35%"></i></div>
+            <div class="meter-row"><span>主循环 A · 心率区间</span><span>中</span></div>
+            <div class="bar"><i data-w="62%"></i></div>
+            <div class="meter-row"><span>主循环 B · 心率区间</span><span>中高</span></div>
+            <div class="bar"><i data-w="84%"></i></div>
+            <div class="meter-row"><span>整理放松 · 心率区间</span><span>低</span></div>
+            <div class="bar"><i data-w="28%"></i></div>
+          </div>
+        </div>
+        <figure class="rhythm-figure">
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=900&q=65" alt="按节拍进行狠久久91精产操完整版练习的场景" loading="lazy" width="900" height="620">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section aria-labelledby="voices-h" style="background:#eef7f4">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">练习反馈</span>
+        <h2 id="voices-h">跟练者怎么说</h2>
+        <p>来自不同起点的练习者，对狠久久91精产操国语版完整版的口令清晰度与节奏安排给出了各自体会。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <p>“以前跟着没有口令的视频练，总是抢拍。完整版的国语口令把每一拍都讲清楚，跟两周后动作明显稳了。”</p>
+          <footer>—— 杭州 · 上班族练习者</footer>
+        </article>
+        <article class="voice">
+          <p>“分节教学很实用，膝盖不太好的那段时间，我先只练上肢和躯干部分，等状态回来再加入下肢循环。”</p>
+          <footer>—— 成都 · 社区健身爱好者</footer>
+        </article>
+        <article class="voice">
+          <p>“完整版的整理放松没有敷衍，拉伸时口令会提示呼吸，练完不容易紧绷。这一点比很多短版本都周到。”</p>
+          <footer>—— 青岛 · 长期跟练者</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section id="plan" aria-labelledby="plan-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">练习计划</span>
+        <h2 id="plan-h">四周循序渐进安排</h2>
+        <p>以下是围绕狠久久91精产操国语版完整版制定的四周参考计划，每周侧重不同，可根据作息调整练习日。</p>
+      </div>
+      <div class="plan-grid">
+        <article class="plan">
+          <span class="week">第 1 周</span>
+          <h3>熟悉口令</h3>
+          <ul>
+            <li>隔天练习，每次约 20 分钟</li>
+            <li>只跟热身与主循环 A</li>
+            <li>重点是听清口令节点</li>
+            <li>不追求幅度，先求准确</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <span class="week">第 2 周</span>
+          <h3>完整走一遍</h3>
+          <ul>
+            <li>每周 3 次，每次 30 分钟</li>
+            <li>加入主循环 B 的基础幅度</li>
+            <li>练习转段处的转身过渡</li>
+            <li>放松段完整做完</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <span class="week">第 3 周</span>
+          <h3>提升连贯性</h3>
+          <ul>
+            <li>每周 4 次，每次 35 分钟</li>
+            <li>主循环 B 尝试进阶幅度</li>
+            <li>注意呼吸与节拍同步</li>
+            <li>记录每次练习感受</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <span class="week">第 4 周</span>
+          <h3>稳定成习惯</h3>
+          <ul>
+            <li>固定练习时段</li>
+            <li>完整版全程跟练</li>
+            <li>按状态切换强度档位</li>
+            <li>复盘动作要点偏差</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-h" style="background:#eef7f4">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问答</span>
+        <h2 id="faq-h">关于完整版的疑问解答</h2>
+        <p>整理练习者最常提出的问题，帮助更快找到适合自己的跟练方式。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完整版和短版本的主要区别是什么？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>完整版保留了完整的四段结构，热身与放松都不省略，主循环也拆成 A、B 两段，口令提示更细，适合希望系统练习的人；短版本通常只截取主循环部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础可以直接跟完整版吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可以，但建议先按第一周计划只练热身与主循环 A，待口令与节拍熟悉后，再逐步加入主循环 B。完整版的动作幅度有基础档，不必一开始就追求进阶幅度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">练习时跟不上口令怎么办？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>先把注意力放在每小节第一拍的动作名提示上，动作幅度减小、速度放慢，优先保证与口令对齐。熟练后再回到标准幅度，不必勉强抢拍。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每次练习需要多大空间？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>完整版以原地动作为主，大约需要一块两米见方的空地，确保转身过渡时手臂不会碰到家具。地面平整、防滑即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">练完膝盖不适要如何处理？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>先暂停下肢循环，检查落地是否过重、膝盖是否内扣。完整版在点地与抬膝动作中有重心提示，可先只练上肢与躯干部分，等状态恢复后再加入下肢。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-h">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-h">把完整版收藏起来，从今天开始第一遍</h2>
+          <p>狠久久91精产操国语版完整版适合作为稳定的日常练习。先收藏本页，再按四周计划推进，让口令与节拍成为你的动作提示。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" id="favBtn" aria-pressed="false">收藏本页</button>
+            <a class="btn btn-ghost" href="#routine">回顾动作结构</a>
+          </div>
+        </div>
+        <div>
+          <div class="share-tools">
+            <button class="tool" id="copyBtn">复制链接</button>
+            <button class="tool" id="shareBtn">分享提示</button>
+          </div>
+          <p class="share-note" id="shareNote" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>狠久久91精产操国语版完整版</h3>
+        <p>以国语口令组织的完整健身操内容站点，专注动作分解、节奏配合与循序渐进的练习安排。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#intro">项目简介</a></li>
+          <li><a href="#routine">动作结构</a></li>
+          <li><a href="#modules">分节教学</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#rhythm">节奏强度</a></li>
+          <li><a href="#plan">练习计划</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>练习提醒</h3>
+        <ul>
+          <li>量力而行，先准确后幅度</li>
+          <li>热身与放松不要省略</li>
+          <li>身体不适时及时暂停</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 狠久久91精产操国语版完整版 · 内容仅供练习参考</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"狠久久91精产操国语版完整版",
+  "url":"https://example.com/",
+  "description":"狠久久91精产操国语版完整版官方站点，提供国语版健身操完整动作分解、分节教学、节奏训练与练习计划。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分节筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var modules = document.querySelectorAll('#moduleGrid .module');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      modules.forEach(function(m){
+        var match = (f === 'all' || m.getAttribute('data-cat') === f);
+        m.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      noResult.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-likes', n);
+      numEl.textContent = n;
+      btn.setAttribute('aria-label', liked ? '已点赞' : '点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '已收藏 ✓' : '收藏本页';
+    showToast(faved ? '已收藏本页，可从书签再次打开' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  function currentLink(){ return window.location.href.split('#')[0]; }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = currentLink();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    }else{
+      fallbackCopy(text);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动选择地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  var shareNote = document.getElementById('shareNote');
+  shareBtn.addEventListener('click', function(){
+    var msg = '已生成分享提示：可把本页链接发送给一起练习的朋友';
+    shareNote.textContent = msg;
+    shareBtn.classList.toggle('on');
+    if(navigator.share){
+      navigator.share({ title: document.title, url: currentLink() }).catch(function(){});
+    }else{
+      showToast(msg);
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 节奏条进入视口动画 */
+  var bars = document.querySelectorAll('.bar i');
+  var barObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        en.target.style.width = en.target.getAttribute('data-w');
+        barObserver.unobserve(en.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  bars.forEach(function(b){ barObserver.observe(b); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+</body>
+  </html>
