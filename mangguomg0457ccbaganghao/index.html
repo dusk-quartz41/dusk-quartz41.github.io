@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芒果mg0457cc_芒果mg0457cc官网_芒果mg0457cc品牌资讯</title>
+<meta name="description" content="芒果mg0457cc品牌官方网站，聚焦芒果mg0457cc的产品理念、生活场景、品牌资讯与用户服务，提供可信、清晰、可检索的品牌信息。">
+<meta name="keywords" content="芒果mg0457cc,芒果mg0457cc官网,芒果mg0457cc品牌资讯">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#e8590c;
+    --brand-deep:#b8430a;
+    --brand-soft:#fdf0e6;
+    --accent:#1f6f5c;
+    --ink:#20242b;
+    --ink-soft:#4d5661;
+    --line:#e6e0d8;
+    --bg:#fbfaf7;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(32,36,43,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.75;font-size:clamp(15px,.55vw + 13.5px,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover{text-decoration:underline}
+  ul,ol{list-style:none}
+  .wrap{width:min(1160px,92vw);margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:8px;top:8px}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(251,250,247,.94);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+  .logo{font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+  .logo::before{content:"";width:.9rem;height:.9rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),#f4a261);display:inline-block}
+  .logo span{color:var(--ink)}
+  .nav-toggle{
+    margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+    color:var(--brand-deep);font-size:.95rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;font-weight:600;
+  }
+  nav.main ul{display:flex;gap:.35rem;flex-wrap:wrap;align-items:center}
+  nav.main a{
+    display:block;padding:.45rem .78rem;border-radius:999px;color:var(--ink-soft);
+    font-size:.95rem;font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none}
+  .searchbox{display:flex;align-items:center;gap:.4rem;margin-left:auto}
+  .searchbox input{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .9rem;
+    font-size:.9rem;width:11rem;color:var(--ink);font-family:inherit;
+  }
+  .searchbox input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:transparent}
+  .searchbox button{
+    border:0;background:var(--brand);color:#fff;padding:.45rem .9rem;border-radius:999px;
+    font-size:.9rem;cursor:pointer;font-weight:600;font-family:inherit;
+  }
+  .searchbox button:hover{background:var(--brand-deep)}
+  .search-hint{width:100%;font-size:.85rem;color:var(--accent);display:none;padding:.2rem 0 .1rem}
+  .search-hint.show{display:block}
+
+  /* hero */
+  .hero{
+    padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(1.8rem,4vw,3rem);
+    background:
+      radial-gradient(900px 380px at 88% -10%,rgba(232,89,12,.16),transparent 65%),
+      radial-gradient(700px 320px at 4% 110%,rgba(31,111,92,.13),transparent 60%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+    background:#e8f4ef;border-radius:999px;padding:.28rem .8rem;font-weight:600;margin-bottom:1rem;
+  }
+  h1{font-size:clamp(1.7rem,3.4vw + .8rem,2.85rem);line-height:1.28;letter-spacing:.5px;margin-bottom:1rem}
+  h1 em{font-style:normal;color:var(--brand)}
+  .hero p.lead{color:var(--ink-soft);font-size:1.02rem;max-width:38rem}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;
+    font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;font-family:inherit;
+    transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  }
+  .btn.primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(232,89,12,.28)}
+  .btn.primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+  .btn.ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn.ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+  .hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s ease}
+  .hero-figure:hover img{transform:scale(1.04)}
+  .hero-figure figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.2rem .9rem;color:#fff;font-size:.85rem;
+    background:linear-gradient(transparent,rgba(20,22,26,.78));
+  }
+  .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.9rem}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem .95rem}
+  .stat b{display:block;font-size:1.28rem;color:var(--brand);line-height:1.3}
+  .stat small{color:var(--ink-soft);font-size:.8rem}
+
+  /* sections generic */
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  .section-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+  h2{font-size:clamp(1.35rem,1.6vw + .9rem,1.95rem);line-height:1.4;margin-bottom:.7rem}
+  h2::after{content:"";display:block;width:2.6rem;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--brand),#f4a261);margin-top:.55rem}
+  h3{font-size:1.1rem;margin-bottom:.45rem;line-height:1.5}
+  .section-head p{color:var(--ink-soft)}
+  .band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  /* cards */
+  .grid{display:grid;gap:1.1rem}
+  .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+  .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0cdb2}
+  .card p{color:var(--ink-soft);font-size:.95rem}
+  .tag{
+    display:inline-block;font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+    background:var(--brand-soft);color:var(--brand-deep);font-weight:600;margin-bottom:.65rem;
+  }
+  .card-media{border-radius:14px;overflow:hidden;margin-bottom:.9rem}
+  .card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s ease}
+  .card:hover .card-media img{transform:scale(1.05)}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-weight:500;font-family:inherit;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .result-count{font-size:.88rem;color:var(--accent);margin-bottom:1rem}
+  .empty{display:none;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+  .empty.show{display:block}
+
+  /* timeline / news list */
+  .news-item{display:grid;grid-template-columns:7.5rem 1fr;gap:1.1rem;padding:1.1rem 0;border-bottom:1px dashed var(--line)}
+  .news-item time{font-size:.85rem;color:var(--accent);font-weight:600}
+  .news-item p{color:var(--ink-soft);font-size:.94rem;margin-top:.2rem}
+
+  /* interactions */
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:.38rem .85rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);
+    font-family:inherit;transition:all .18s ease;
+  }
+  .like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+  .like-btn.liked .heart{transform:scale(1.2)}
+  .heart{transition:transform .18s ease;display:inline-block}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;
+    color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+  }
+  .faq-q:hover{background:var(--brand-soft)}
+  .faq-q .icon{color:var(--brand);font-size:1.15rem;transition:transform .2s ease;flex:none}
+  .faq-item.open .faq-q .icon{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.93rem}
+  .faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem}
+
+  /* quote / brand story */
+  .story{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+  .story figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+  .story figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .quote{border-left:4px solid var(--brand);padding:.4rem 0 .4rem 1rem;color:var(--ink-soft);font-size:.98rem;margin-top:1rem}
+  .kv{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;margin-top:1.2rem}
+  .kv div{background:var(--brand-soft);border-radius:12px;padding:.75rem .9rem}
+  .kv b{color:var(--brand-deep);display:block;font-size:1.05rem}
+  .kv small{color:var(--ink-soft);font-size:.8rem}
+
+  /* footer */
+  footer.site{background:#1e2521;color:#cfd8d1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer.site a{color:#cfd8d1;font-size:.92rem}
+  footer.site a:hover{color:#fff}
+  footer.site li{margin-bottom:.4rem;font-size:.92rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9aa8a0}
+  .foot-bottom .tagline{color:#b9c6bd}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#20242b;color:#fff;
+    padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+    transition:all .28s ease;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* back to top */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+    align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(232,89,12,.35);z-index:90;
+  }
+  .to-top.show{display:flex}
+  .to-top:hover{background:var(--brand-deep)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+    .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+    .story{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block}
+    nav.main{width:100%;order:5;display:none}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;align-items:stretch;gap:.15rem;padding:.4rem 0 .7rem}
+    nav.main a{padding:.6rem .8rem;border-radius:10px}
+    .searchbox{margin-left:auto;order:4;width:100%}
+    .searchbox input{flex:1;width:auto}
+    .grid.cols-3,.grid.cols-2{grid-template-columns:1fr}
+    .stat-row{grid-template-columns:1fr 1fr}
+    .news-item{grid-template-columns:1fr;gap:.3rem}
+    .foot-grid{grid-template-columns:1fr}
+    .kv{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="芒果mg0457cc 品牌首页">芒果<span>mg0457cc</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#scenes">生活场景</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+
+    <div class="searchbox">
+      <input type="search" id="siteSearch" placeholder="搜索栏目关键词" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">芒果mg0457cc · 品牌官方网站</span>
+        <h1>芒果mg0457cc：把<em>刚好的甜</em>，做成日常里的一份确定</h1>
+        <p class="lead">芒果mg0457cc 围绕芒果风味与现代生活方式展开品牌实践，从原料筛选、风味调配到包装与内容表达，用清晰一致的标准，为城市生活提供轻负担、易分享、可长期陪伴的味觉选择。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#products">查看产品系列</a>
+          <a class="btn ghost" href="#brand">了解品牌理念</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>12年</b><small>风味研发积累</small></div>
+          <div class="stat"><b>38款</b><small>在售风味组合</small></div>
+          <div class="stat"><b>96%</b><small>复购用户满意度</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=1000&q=70" alt="芒果mg0457cc 品牌主视觉中的新鲜芒果切片与产品陈列" loading="eager" width="1000" height="750">
+        <figcaption>芒果mg0457cc 2026 年度品牌主视觉：以成熟芒果的自然色泽为灵感。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>芒果mg0457cc 的品牌理念：甜要刚刚好</h2>
+        <p>芒果mg0457cc 认为，好的风味不需要堆叠，而是需要被准确地表达。品牌以“刚刚好”为核心尺度，在果味浓度、酸甜比例与入口温度之间反复调试，让每一次品尝都稳定可预期。</p>
+      </div>
+      <div class="story">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1605027990121-cbae9e0642df?auto=format&fit=crop&w=900&q=70" alt="芒果mg0457cc 研发场景中的芒果原料分选与风味记录" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <h3>从一颗芒果开始的标准化之路</h3>
+          <p>芒果mg0457cc 的风味团队在原料端建立了分级记录机制，对不同成熟度芒果的香气、纤维感与酸度形成可复用的描述语言。这些描述最终转化为配方中的量化参数，让果园里的自然差异，能够被稳定地还原在杯与罐中。</p>
+          <p>品牌并不追求夸张的浓度表达，而是更看重喝完之后是否轻松。芒果mg0457cc 的多数产品把甜度控制在中等区间，保留芒果本身的清亮尾韵，适合早餐、午后与运动后等多种时段。</p>
+          <blockquote class="quote">“我们不发明芒果的味道，只是努力把它的好状态留住。”——芒果mg0457cc 风味研发团队</blockquote>
+          <div class="kv">
+            <div><b>分级原料</b><small>按成熟度与香气分层记录</small></div>
+            <div><b>轻负担配方</b><small>甜度与酸度的平衡设计</small></div>
+            <div><b>可追溯批次</b><small>每批次留存风味档案</small></div>
+            <div><b>长期陪伴</b><small>面向日常的高频选择</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>芒果mg0457cc 产品系列</h2>
+        <p>按饮用场景与口味偏好整理的三条产品线，覆盖日常通勤、家庭分享与轻运动补给。使用下方标签筛选，可快速定位适合你的芒果mg0457cc 产品。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="产品标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="轻饮">轻饮</button>
+        <button class="chip" data-filter="分享装">分享装</button>
+        <button class="chip" data-filter="运动补给">运动补给</button>
+        <button class="chip" data-filter="限定">季节限定</button>
+      </div>
+      <p class="result-count" id="resultCount">当前展示 6 款芒果mg0457cc 产品</p>
+
+      <div class="grid cols-3" id="productGrid">
+        <article class="card product-card" data-tag="轻饮">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=700&q=70" alt="芒果mg0457cc 轻饮系列芒果气泡饮品产品图" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">轻饮</span>
+          <h3>芒果mg0457cc 清芒气泡</h3>
+          <p>细密气泡托起芒果香气，入口清爽不黏腻，适合午后需要一点提神感的时刻。冷藏后风味更完整。</p>
+          <button class="like-btn" data-likes="128" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-num">128</span></button>
+        </article>
+
+        <article class="card product-card" data-tag="分享装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571680322279-a226e6a4cc2a?auto=format&fit=crop&w=700&q=70" alt="芒果mg0457cc 分享装芒果果肉饮品家庭装产品图" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">分享装</span>
+          <h3>芒果mg0457cc 果肉大满足</h3>
+          <p>保留可咀嚼果肉颗粒，容量适合家庭或办公室共享。搭配早餐面包与轻食沙拉都不显甜腻。</p>
+          <button class="like-btn" data-likes="204" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-num">204</span></button>
+        </article>
+
+        <article class="card product-card" data-tag="运动补给">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&w=700&q=70" alt="芒果mg0457cc 运动补给系列芒果电解质饮料产品图" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">运动补给</span>
+          <h3>芒果mg0457cc 轻电解质</h3>
+          <p>针对出汗后的口感需求设计，芒果风味轻快，入口不齁。适合跑步、骑行与健身后补充。</p>
+          <button class="like-btn" data-likes="167" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-num">167</span></button>
+        </article>
+
+        <article class="card product-card" data-tag="限定">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1591073113125-e46713c829ed?auto=format&fit=crop&w=700&q=70" alt="芒果mg0457cc 季节限定芒果椰香风味产品图" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">季节限定</span>
+          <h3>芒果mg0457cc 芒椰盛夏</h3>
+          <p>芒果与椰乳的轻盈组合，香气层次更柔和。每年夏季短暂上架，是品牌用户最期待的限定风味之一。</p>
+          <button class="like-btn" data-likes="312" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-num">312</span></button>
+        </article>
+
+        <article class="card product-card" data-tag="轻饮">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?auto=format&fit=crop&w=700&q=70" alt="芒果mg0457cc 轻饮系列芒果茶饮产品图" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">轻饮</span>
+          <h3>芒果mg0457cc 芒果轻茶</h3>
+          <p>以茶底承接芒果甜香，尾段更干净。适合搭配阅读、工作等需要长时间专注的场景。</p>
+          <button class="like-btn" data-likes="96" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-num">96</span></button>
+        </article>
+
+        <article class="card product-card" data-tag="分享装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1615478503562-ec2d8aa0e24e?auto=format&fit=crop&w=700&q=70" alt="芒果mg0457cc 分享装芒果酸奶基底产品图" loading="lazy" width="700" height="438">
+          </div>
+          <span class="tag">分享装</span>
+          <h3>芒果mg0457cc 芒芒酸奶</h3>
+          <p>酸奶基底让整体口感更醇厚，适合作为下午茶或聚会饮品。冰镇后与水果切块同食更佳。</p>
+          <button class="like-btn" data-likes="143" aria-pressed="false"><span class="heart">♡</span> 喜欢 <span class="like-num">143</span></button>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配的产品，试试其他标签或更换关键词。</p>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>芒果mg0457cc 的三个日常场景</h2>
+        <p>品牌把产品放回真实生活里检验。一杯饮品是否合适，往往取决于它出现在什么时间、与谁一起、需要承担什么样的情绪。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="芒果mg0457cc 早餐场景中与面包搭配的芒果饮品" loading="lazy" width="700" height="438">
+          </div>
+          <h3>清晨：给一天一个轻的开场</h3>
+          <p>芒果mg0457cc 的轻饮系列被不少用户放进早餐组合。相较浓甜饮品，它更容易与谷物、吐司形成平衡，也不会在上午带来明显负担感。</p>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="芒果mg0457cc 办公室分享场景中的团队饮品" loading="lazy" width="700" height="438">
+          </div>
+          <h3>午后：分享让甜味变轻</h3>
+          <p>办公室分享装是芒果mg0457cc 复购率较高的产品线。大容量与易分装设计，让一杯饮品成为团队之间自然的连接点，也降低了选择成本。</p>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="芒果mg0457cc 运动后补给场景中的芒果风味饮品" loading="lazy" width="700" height="438">
+          </div>
+          <h3>傍晚：运动后的清爽回补</h3>
+          <p>轻电解质系列针对出汗后的味觉偏好调整配方，避免过甜带来的口干感。芒果香气在这里承担的是安抚与收尾的角色。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>芒果mg0457cc 品牌资讯</h2>
+        <p>来自芒果mg0457cc 品牌团队的最新动态、产品进展与用户活动记录。</p>
+      </div>
+      <div class="grid cols-2">
+        <div>
+          <article class="news-item">
+            <time datetime="2026-11-18">2026.11.18</time>
+            <div>
+              <h3>芒果mg0457cc 完成年度风味档案更新</h3>
+              <p>品牌研发团队完成新一轮芒果原料风味档案整理，覆盖不同成熟度样本的香气与酸度记录，为后续配方微调提供依据。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-09">2026.10.09</time>
+            <div>
+              <h3>轻电解质系列进入更多运动场景</h3>
+              <p>芒果mg0457cc 与多个城市跑团开展合作，在训练补给点提供轻电解质产品试饮，收集关于口感与温度的真实反馈。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-08-22">2026.08.22</time>
+            <div>
+              <h3>芒椰盛夏限定收官，用户共创口味征集开启</h3>
+              <p>夏季限定产品完成本年度供应，芒果mg0457cc 同步开启下一季口味征集，用户可提交希望尝试的芒果复合风味组合。</p>
+            </div>
+          </article>
+        </div>
+        <div>
+          <article class="news-item">
+            <time datetime="2026-06-30">2026.06.30</time>
+            <div>
+              <h3>包装减量方案进入测试阶段</h3>
+              <p>芒果mg0457cc 在部分分享装产品上测试更轻量的包装结构，目标是在保证运输安全的前提下减少材料使用。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-04-14">2026.04.14</time>
+            <div>
+              <h3>芒果mg0457cc 用户开放日回顾</h3>
+              <p>品牌邀请长期用户走进风味实验室，体验从原料分选到成品品评的完整流程，并现场收集了对甜度区间的偏好数据。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-02-05">2026.02.05</time>
+            <div>
+              <h3>年度用户口味报告发布</h3>
+              <p>报告显示，中等甜度、带轻微酸感的芒果风味最受欢迎，芒果mg0457cc 据此调整了部分产品线的糖酸比例。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于芒果mg0457cc 的常见问答</h2>
+        <p>整理用户最常提出的问题，帮助你更快了解芒果mg0457cc 的产品与品牌。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">芒果mg0457cc 的产品甜度如何？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>芒果mg0457cc 多数产品采用中等甜度设计，保留芒果本身的香气与轻微酸感。不同系列会有差异，轻饮与轻电解质系列更清爽，分享装与酸奶基底的醇厚感更强。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何选择适合自己的芒果mg0457cc 产品？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以从场景出发：需要提神与清爽时选择轻饮系列；家庭或团队共享选择分享装；运动出汗后选择轻电解质系列；想尝试新鲜风味则关注季节限定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">芒果mg0457cc 的季节限定会回归吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>部分限定风味会根据用户反馈评估回归可能。品牌通常会在夏季时段重新上架呼声较高的组合，具体时间以官方发布的信息为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">芒果mg0457cc 的原料标准是如何确定的？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>品牌以成熟度、香气表现与酸度为三大核心维度建立分级记录，并在每批次生产中留存风味档案，确保配方调整有据可依。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>与芒果mg0457cc 保持联系</h2>
+        <p>无论是产品建议、合作咨询还是用户共创投稿，芒果mg0457cc 都欢迎你留下声音。</p>
+      </div>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>品牌联络方式</h3>
+          <p>商务合作：brand@mg0457cc.example</p>
+          <p>用户反馈：hello@mg0457cc.example</p>
+          <p>工作时间：周一至周五 09:30–18:00</p>
+          <p>品牌地址：华南地区芒果mg0457cc 风味研发中心</p>
+        </div>
+        <div class="card">
+          <h3>把这一页分享给朋友</h3>
+          <p>如果你也认同“甜要刚刚好”，可以复制当前页面链接，发给喜欢芒果风味的朋友。</p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem">
+            <button class="btn primary" id="copyLinkBtn" type="button">复制页面链接</button>
+            <button class="btn ghost" id="shareBtn" type="button">分享提示</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>芒果mg0457cc</h3>
+        <p class="tagline">芒果mg0457cc 品牌官方网站，记录芒果风味与现代生活方式的长期实践。页面内容围绕芒果mg0457cc 的产品、场景与资讯展开。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#scenes">生活场景</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>用户服务</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 芒果mg0457cc 品牌官方网站</span>
+      <span>芒果mg0457cc · 芒果风味生活记录</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "芒果mg0457cc",
+  "alternateName": "芒果mg0457cc 官网",
+  "description": "芒果mg0457cc 是聚焦芒果风味与现代生活方式的品牌，提供轻饮、分享装与运动补给等产品系列。",
+  "url": "https://www.mg0457cc.example/",
+  "slogan": "把刚好的甜，做成日常里的一份确定",
+  "foundingDate": "2014"
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#productGrid .product-card');
+  var resultCount = document.getElementById('resultCount');
+  var emptyState = document.getElementById('emptyState');
+
+  function applyFilter(filter){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = filter === 'all' || card.getAttribute('data-tag') === filter;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    resultCount.textContent = '当前展示 ' + shown + ' 款芒果mg0457cc 产品';
+    emptyState.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.querySelector('.heart').textContent = liked ? '♥' : '♡';
+      numEl.textContent = liked ? base + 1 : base;
+      if(liked) showToast('已记录你的喜欢');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 站内搜索过滤
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+
+  function doSearch(){
+    var kw = (searchInput.value || '').trim();
+    if(!kw){
+      searchHint.classList.remove('show');
+      searchHint.textContent = '';
+      return;
+    }
+    var found = 0;
+    cards.forEach(function(card){
+      var text = card.textContent + ' ' + (card.querySelector('h3') ? card.querySelector('h3').textContent : '');
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) found++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    var allChip = document.querySelector('#filterBar .chip[data-filter="all"]');
+    if(allChip) allChip.classList.add('active');
+    resultCount.textContent = '搜索“' + kw + '”匹配到 ' + found + ' 款芒果mg0457cc 产品';
+    emptyState.classList.toggle('show', found === 0);
+    searchHint.textContent = found > 0
+      ? '已为你过滤出 ' + found + ' 款与“' + kw + '”相关的芒果mg0457cc 产品'
+      : '暂未找到与“' + kw + '”匹配的产品，可尝试“芒果”“轻饮”等关键词';
+    searchHint.classList.add('show');
+  }
+
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()){
+      searchHint.classList.remove('show');
+      applyFilter('all');
+    }
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏中的页面链接');
+    }
+  });
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '芒果mg0457cc 品牌官方网站',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('可在浏览器菜单中选择“分享”发送给朋友');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
